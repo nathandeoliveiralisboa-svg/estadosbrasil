@@ -1,5 +1,7 @@
 body {
     background-color: rgb(229, 0, 0);
+    font-weight: bold;
+    font-family: sans-serif;
 }
 
 h1 {
